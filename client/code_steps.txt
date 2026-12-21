@@ -1,0 +1,43 @@
+=== Quick Links ===
+Frontend (Local):  http://localhost:5173
+Backend (Local):   http://localhost:3002
+Frontend (Docker): http://localhost:8080
+Backend (Docker):  http://localhost:3005
+Frontend (Render): https://fit-web-front-end.onrender.com
+Backend (Render):  https://fit-web-fullstack-c-2026.onrender.com
+
+=== 1. Go to project folder (if using a regular terminal) ===
+cd "D:\disk d download\random_Admin_2026_fo_ai\Documents\GitHub\fullstack_project_2026\PostItApp(12-11)_v2\fit-web-fullstack_c_2026"
+
+=== 2. Pull latest changes from GitHub (if needed) ===
+git pull
+
+=== 3. Start Local Dev (2 terminals) ===
+Terminal 1: cd server; npm run dev
+Terminal 2: cd client; npm run dev
+
+=== 4. Build & start Docker (make sure Docker Desktop is open) ===
+docker compose up --build -d
+docker ps
+docker logs fit-web-fullstack_c_2026-server-1
+
+=== 5. Run tests (4 tests: Login + Registration) ===
+cd client
+npm run test:run
+npm run lint
+cd ..
+
+=== 6. Check Git status & recent commits ===
+git status
+git log -n 5 --oneline
+
+=== 7. After completing the viva task (commit & push) ===
+git add .
+git commit -m "viva update"
+git push
+
+=== 8. Rebuild Docker after your change ===
+docker compose up --build -d
+
+=== 9. Stop Docker (when finished) ===
+docker compose down
