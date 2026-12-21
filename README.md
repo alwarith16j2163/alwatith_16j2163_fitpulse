@@ -157,3 +157,9 @@ docker compose down
 | `member` | `ali@fitpulse.com` | `Member123` |
 | `member` | `sara@fitpulse.com` | `Member123` |
 | `member` | `omar@fitpulse.com` | `Member123` |
+
+
+PORT = 3002
+DNS_SERVERS = 8.8.8.8,1.1.1.1
+MONGODB_URI = mongodb+srv://admin:admin1234@clusters.0vusgix.mongodb.net/PostITApp-Sem-2627?retryWrites=true&w=majority
+
